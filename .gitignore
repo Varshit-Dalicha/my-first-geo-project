@@ -1,0 +1,9 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Sensitive data (optional but good practice)
+secrets.json
